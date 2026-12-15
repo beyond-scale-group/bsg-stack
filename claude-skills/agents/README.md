@@ -35,7 +35,7 @@ single one in an isolated worktree with `/tick-one <agent>`.
 | `seo` | `seo` | commit | Meta tags, sitemap, internal links, structured data, keyword coverage. |
 | `docs-keeper` | `docs-keeper` | commit | README / CHANGELOG / `.bsg/` doc staleness, dead links, drifted commands. |
 | `security` | `security` | pr | Dependency vulns, committed secrets, OWASP top-10 gaps. |
-| `marketing` | `marketing` | pr | Content calendar, feature↔marketing alignment, campaign briefs. |
+| `marketing` | `marketing` | pr | Content calendar, feature↔marketing alignment, campaign briefs; on explicit ask, coaching from the `bibliotheque-marketing` frameworks. |
 | `storytelling` | `storytelling` | pr | Brand narrative bible, voice consistency, talking points. |
 | `pr-comms` | `pr-comms` | pr | Newsworthy events, press releases, press kit. |
 | `cleaner` | `cleaner` | pr | Backlog hygiene: orphaned locks, stale labels, duplicate issues. |
