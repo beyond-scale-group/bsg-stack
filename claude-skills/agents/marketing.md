@@ -15,7 +15,7 @@ description: >
   leads", "améliorer ma landing", "message marketing", "plan marketing",
   "lancement", or "copywriting".
 tools: Read, Glob, Grep, Bash, Write
-model: haiku
+model: sonnet
 skills: [marketing-report, bibliotheque-marketing]
 color: pink
 output: pr
